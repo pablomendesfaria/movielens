@@ -157,6 +157,12 @@ ENV/
 env.bak/
 venv.bak/
 
+# Cloud credentials and local service account keys
+*service-account*.json
+*credentials*.json
+gcp-key*.json
+google-application-credentials*.json
+
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -205,6 +211,11 @@ tempCodeRunnerFile.py
 
 # Ruff stuff:
 .ruff_cache/
+
+# Project-local data extracts
+data/
+*.zip
+*.csv
 
 # PyPI configuration file
 .pypirc
